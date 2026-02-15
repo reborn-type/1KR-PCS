@@ -1,0 +1,14 @@
+/home/reborn/code/C# Files/1KR/bin/Debug/net10.0/1KR
+/home/reborn/code/C# Files/1KR/bin/Debug/net10.0/1KR.deps.json
+/home/reborn/code/C# Files/1KR/bin/Debug/net10.0/1KR.runtimeconfig.json
+/home/reborn/code/C# Files/1KR/bin/Debug/net10.0/1KR.dll
+/home/reborn/code/C# Files/1KR/bin/Debug/net10.0/1KR.pdb
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.GeneratedMSBuildEditorConfig.editorconfig
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.AssemblyInfoInputs.cache
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.AssemblyInfo.cs
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.csproj.CoreCompileInputs.cache
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.dll
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/refint/1KR.dll
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.pdb
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/1KR.genruntimeconfig.cache
+/home/reborn/code/C# Files/1KR/obj/Debug/net10.0/ref/1KR.dll
